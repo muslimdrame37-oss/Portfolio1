@@ -42,3 +42,7 @@ if (menuButton && mobileMenu && menuOverlay) {
         }
     });
 }
+
+let logo = document.getElementById("logo")
+
+console.log(logo.outerText)
